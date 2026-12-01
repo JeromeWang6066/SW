@@ -71,3 +71,6 @@ python scripts/04_grid_profiles.py
 已发表钟点偏差按同类日重估的闭环见 [clock_hour_loop.md](clock_hour_loop.md)。
 150 门前面四道误差判断的对照见 [error_gate.md](error_gate.md)。
 150 门以下按留出日加入闭环的对照见 [add_below_gate.md](add_below_gate.md)。
+连续同向差距后的水平挪动见 [sustained_gap.md](sustained_gap.md)。
+大波动加大挪动、其余沿用 4 小时规则见 [sustained_gap_combined.md](sustained_gap_combined.md)。
+四小时补一半和只微调、PR 29、PR 30 的对照见 [four_hour_compare.md](four_hour_compare.md)。
