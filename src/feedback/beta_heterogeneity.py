@@ -34,6 +34,14 @@ def shrinkage_beta(beta_c: float, beta_pool: float, n_c: float, m: float) -> flo
     return float(weight * city + (1.0 - weight) * pool)
 
 
+def fresh_city_beta(slope: float, n: int, min_fired: int = 200) -> dict[str, object]:
+    """One city's slope on one seed. Too few hours, or a slope outside (0, 1], is not used."""
+    count = int(n)
+    value = float(slope)
+    adopted = count >= int(min_fired) and persistence_adopted(value)
+    return {"n": count, "slope": value, "adopted": bool(adopted)}
+
+
 def smaller_beta(beta_c: float, beta_pool: float) -> float:
     """City slope capped so it cannot exceed the pooled slope."""
     city = float(beta_c)
