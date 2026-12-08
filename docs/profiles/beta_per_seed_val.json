@@ -1,0 +1,111 @@
+{
+  "passed": true,
+  "failures": [],
+  "protocol": "docs/BETA_PER_SEED_PLAN.md",
+  "betas": {
+    "42": {
+      "copied": true,
+      "ny": {
+        "n": 6265,
+        "slope": 0.5569426622672518,
+        "adopted": true
+      },
+      "chi": {
+        "n": 3963,
+        "slope": 0.4026362582477974,
+        "adopted": true
+      }
+    },
+    "43": {
+      "copied": false,
+      "ny": {
+        "n": 5819,
+        "slope": 0.5724244244962967,
+        "adopted": true
+      },
+      "chi": {
+        "n": 4140,
+        "slope": 0.4948447921588321,
+        "adopted": true
+      }
+    },
+    "44": {
+      "copied": false,
+      "ny": {
+        "n": 6184,
+        "slope": 0.5677124742295293,
+        "adopted": true
+      },
+      "chi": {
+        "n": 4044,
+        "slope": 0.44883867643437253,
+        "adopted": true
+      }
+    },
+    "45": {
+      "copied": false,
+      "ny": {
+        "n": 5868,
+        "slope": 0.5993908686666088,
+        "adopted": true
+      },
+      "chi": {
+        "n": 4311,
+        "slope": 0.4770719585022147,
+        "adopted": true
+      }
+    },
+    "46": {
+      "copied": false,
+      "ny": {
+        "n": 5948,
+        "slope": 0.604105037267106,
+        "adopted": true
+      },
+      "chi": {
+        "n": 4171,
+        "slope": 0.49992969678406873,
+        "adopted": true
+      }
+    },
+    "47": {
+      "copied": false,
+      "ny": {
+        "n": 6040,
+        "slope": 0.5526790708739848,
+        "adopted": true
+      },
+      "chi": {
+        "n": 4260,
+        "slope": 0.4428199326665572,
+        "adopted": true
+      }
+    },
+    "48": {
+      "copied": false,
+      "ny": {
+        "n": 6013,
+        "slope": 0.5985332882104587,
+        "adopted": true
+      },
+      "chi": {
+        "n": 4027,
+        "slope": 0.4719669808334672,
+        "adopted": true
+      }
+    }
+  },
+  "shared": {
+    "beta_pool": 0.5047460097946708,
+    "city": {
+      "ny": 0.5569426622672518,
+      "chi": 0.4026362582477974,
+      "adopted": true
+    },
+    "smaller": {
+      "ny": 0.5047460097946708,
+      "chi": 0.4026362582477974,
+      "adopted": true
+    }
+  }
+}
