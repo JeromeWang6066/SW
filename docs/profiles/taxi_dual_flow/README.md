@@ -4,7 +4,7 @@
 
 主表按官方预处理对真值截尾。全年统计量包含未来分布信息。滚动校正用到了已发生的目标城观测，不能与静态迁移直接排名。旧上车测试段已经用于前期研究。
 
-[实验协议](../../TAXI_DUAL_FLOW_PLAN.md) · [复现和论文参照](../../TAXI_DUAL_FLOW_RUNBOOK.md) · [验证锁](validation.json) · [每次结果](runs.json) · [统计汇总](results.json) · [尺度核验](scale.md)
+[结果解读](findings.md) · [实验协议](../../TAXI_DUAL_FLOW_PLAN.md) · [复现和论文参照](../../TAXI_DUAL_FLOW_RUNBOOK.md) · [验证锁](validation.json) · [每次结果](runs.json) · [统计汇总](results.json) · [尺度核验](scale.md)
 
 ![全时段五次运行的上下车平均误差](comparison.png)
 

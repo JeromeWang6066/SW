@@ -80,7 +80,7 @@ def headline(results, lock):
         "# DC Taxi · 上车和下车的三天迁移实验", "",
         "源城列为迁移起点，目标均为 DC。源教师另表。每个通道独立训练，先在每个种子内等权平均两项 MAE、两项已开方的 RMSE，再统计五个种子的均值 ± 样本标准差。单位是每格每小时的次数。简单基线为确定值。", "",
         "主表按官方预处理对真值截尾。全年统计量包含未来分布信息。滚动校正用到了已发生的目标城观测，不能与静态迁移直接排名。旧上车测试段已经用于前期研究。", "",
-        "[实验协议](../../TAXI_DUAL_FLOW_PLAN.md) · [复现和论文参照](../../TAXI_DUAL_FLOW_RUNBOOK.md) · [验证锁](validation.json) · [每次结果](runs.json) · [统计汇总](results.json) · [尺度核验](scale.md)", "",
+        "[结果解读](findings.md) · [实验协议](../../TAXI_DUAL_FLOW_PLAN.md) · [复现和论文参照](../../TAXI_DUAL_FLOW_RUNBOOK.md) · [验证锁](validation.json) · [每次结果](runs.json) · [统计汇总](results.json) · [尺度核验](scale.md)", "",
         "![全时段五次运行的上下车平均误差](comparison.png)", "",
         "## 全时段配对差", "",
         "候选减参照，负值表示误差降低。区间为 2000 次按天配对重抽的 95% 分位区间。五次方向按种子 42–46 排列，− 表示 MAE 下降。", "",
@@ -155,10 +155,11 @@ def chart(index):
             x = [j + offset for j, v in enumerate(vals) if v]
             ax.errorbar(x, [v["mean"][i] for v in vals if v], yerr=[v["sd"][i] for v in vals if v],
                         fmt="o", capsize=4, color=color, label=city.upper() + " → DC")
-        ax.set_xticks(range(6), ["FT", "Affine", "Clock", "Rolling", "Vote", "β"])
+        ax.set_xticks(range(6), ["P0\nFT", "P1\nAffine", "P2\nClock", "P4\nRolling", "P6\nVote", "P9\nβ"])
         ax.set_ylabel("Trips per cell-hour")
         ax.axvline(2.5, ls="--", lw=1, color="0.65")
-        ax.set_xlabel("P0 – P2    static             P4 – P9    feedback")
+        for x, label in [(0.25, "Static"), (0.75, "Online corrections")]:
+            ax.text(x, -.17, label, transform=ax.transAxes, ha="center", va="top", color="0.3")
         ax.grid(axis="y", alpha=.18)
         ax.spines[["top", "right"]].set_visible(False)
         ax.legend(frameon=False)

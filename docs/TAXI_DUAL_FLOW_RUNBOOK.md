@@ -2,9 +2,13 @@
 
 [固定协议](TAXI_DUAL_FLOW_PLAN.md)规定训练矩阵、时间预算、评价分母和判定规则。下面的命令在项目根目录和已激活的 Python 环境执行。数据沿用 [DATA.md](DATA.md)，每座城市需同时提供命名明确的 Taxi 上车和下车数组。真实运行使用单卡 CUDA。安装 requirements.txt 及 pytest 后可在 CPU 上运行合成测试。
 
+[结果解读](profiles/taxi_dual_flow/findings.md) · [完整报告](profiles/taxi_dual_flow/README.md) · [误差尺度](profiles/taxi_dual_flow/scale.md)
+
 ## 执行顺序
 
 只检查已经发布的表时，从根目录运行 `python scripts/35_verify_taxi_scores.py`。这个独立脚本只依赖 Python 标准库，重算每个分组的均值和样本标准差、配对差，核对日期和流量切片能否还原总误差。它不重建神经网络预测或重抽置信区间。
+
+本机有原始 DC 数组（`data/raw/crosstres_extract/DC/TaxiDC_{pickup,dropoff}.npy`）和对应的微调历史、测试预测缓存时，可再运行 `python scripts/35_replay_taxi_checks.py`。脚本只读，使用 NumPy 独立解仿射系数、重放投票和日内反馈，并按抽中日期的次数加权重算区间。它核对本次完整配对的 P0、P4、P6、P8、P9 共 400 个全时段指标（两种真值）和 8 组比较的 MAE、RMSE 区间，不调用项目训练或评分代码。
 
 全量重新训练应使用独立的实验副本，起点可取提交 `9d7d224`（尚未写入首轮验证锁）。保留已经发表的文件。不同运行的权重和历史预测哈希可能不同，已有锁会拒绝被不同内容覆盖。
 
