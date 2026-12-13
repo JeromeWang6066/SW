@@ -74,3 +74,4 @@ python scripts/04_grid_profiles.py
 连续同向差距后的水平挪动见 [sustained_gap.md](sustained_gap.md)。
 大波动加大挪动、其余沿用 4 小时规则见 [sustained_gap_combined.md](sustained_gap_combined.md)。
 四小时补一半和只微调、PR 29、PR 30 的对照见 [four_hour_compare.md](four_hour_compare.md)。
+相等算赢和滑动平均见 [tie_ma.md](tie_ma.md)。
