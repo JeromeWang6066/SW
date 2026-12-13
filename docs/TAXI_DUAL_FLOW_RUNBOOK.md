@@ -4,6 +4,10 @@
 
 ## 执行顺序
 
+只检查已经发布的表时，从根目录运行 `python scripts/35_verify_taxi_scores.py`。这个独立脚本只依赖 Python 标准库，重算每个分组的均值和样本标准差、配对差，核对日期和流量切片能否还原总误差。它不重建神经网络预测或重抽置信区间。
+
+全量重新训练应使用独立的实验副本，起点可取提交 `9d7d224`（尚未写入首轮验证锁）。保留已经发表的文件。不同运行的权重和历史预测哈希可能不同，已有锁会拒绝被不同内容覆盖。
+
 ```sh
 python -m pytest -q tests
 python -u scripts/35_taxi_dual_flow.py --stage preflight
