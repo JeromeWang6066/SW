@@ -35,28 +35,31 @@ class GridFlowDataset:
         return self.x[idx], self.y[idx]
 
 
-def load_city_array(city: str, processed_dir: str | Path = "data/processed") -> np.ndarray:
+def load_city_array(
+    city: str, processed_dir: str | Path = "data/processed", *, flow_type: str | None = None
+) -> np.ndarray:
     """Try common filenames under ``processed/{city}/``.
 
     Looks for ``flow.npy``, ``data.npz`` (key ``flow``), or CrossTReS-style
     ``Taxi{CITY}_pickup.npy`` under ``upstream/`` soft-link. Does not download.
     """
+    # An explicit channel must never resolve to an unlabelled legacy array.
+    if flow_type not in (None, "pickup", "dropoff"):
+        raise ValueError(f"unsupported taxi flow: {flow_type!r}")
     city = city.lower()
     root = Path(processed_dir) / city
     npy = root / "flow.npy"
     npz = root / "data.npz"
     city_up = city.upper()
-    upstream_candidates = [
-        root / "upstream" / f"Taxi{city_up}_pickup.npy",
-        root / f"Taxi{city_up}_pickup.npy",
-    ]
+    filename = f"Taxi{city_up}_{flow_type or 'pickup'}.npy"
+    upstream_candidates = [root / "upstream" / filename, root / filename]
 
-    if npy.is_file():
+    if flow_type is None and npy.is_file():
         arr = np.load(npy)
         _assert_time_major(arr, city)
         return arr
 
-    if npz.is_file():
+    if flow_type is None and npz.is_file():
         with np.load(npz) as z:
             if "flow" not in z:
                 raise KeyError(f"{npz} missing key 'flow'. Keys={list(z.keys())}")
@@ -70,11 +73,7 @@ def load_city_array(city: str, processed_dir: str | Path = "data/processed") -> 
             _assert_time_major(arr, city)
             return arr
 
-    raise FileNotFoundError(
-        f"No processed array for city={city!r} under {root}. "
-        f"Expected {npy.name}, {npz.name}, or CrossTReS "
-        f"Taxi{city_up}_pickup.npy (see docs/DATA.md for verified download URLs)."
-    )
+    raise FileNotFoundError(f"No {filename} under {root} or its upstream directory")
 
 
 def min_max_normalize(
@@ -111,6 +110,7 @@ def prepare_city_windows(
     *,
     few_shot_days: int = 0,
     concatenate_all_for_train: bool = False,
+    flow_type: str | None = None,
 ) -> Dict[str, Any]:
     """Load one city, normalize, and build train/val/test windows.
 
@@ -120,7 +120,7 @@ def prepare_city_windows(
     are still returned separately so checkpoint selection can use the val cut.
     ``few_shot_days > 0`` trims only the train windows (target 3-day protocol).
     """
-    raw = load_city_array(city, processed_dir)
+    raw = load_city_array(city, processed_dir, flow_type=flow_type)
     mask = valid_region_mask(raw)
     if int(mask.sum()) == 0:
         raise ValueError(f"{city}: spatial mask is empty")

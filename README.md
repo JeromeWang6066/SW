@@ -4,6 +4,12 @@
 **仓库：** [JeromeWang6066/SW](https://github.com/JeromeWang6066/SW)  
 **阶段：** 训练结果、分档重放、匹配源格、按格仿射和形状混合都已写入文档。2026-11-16 的方法全文和数据流见 [docs/METHODOLOGY.md](docs/METHODOLOGY.md)。Pearson 乘子仍未实现。数字见 [docs/RESULTS.md](docs/RESULTS.md)。大数据与权重不入库。
 
+### 2026-12-13 · DC Taxi 上车和下车实验
+
+两条迁移路线各重复五次。下车预测的 MAE 和 RMSE 在 10 次对照中均有下降。滚动校正使用已发生的额外观测，和静态模型分开报告。下方 11 月的记录对应早期上车实验。
+
+[结果解读与 MAE 尺度](docs/profiles/taxi_dual_flow/findings.md) · [全量结果和图表](docs/profiles/taxi_dual_flow/README.md) · [未截尾和分组结果](docs/profiles/taxi_dual_flow/scale.md) · [实验协议](docs/TAXI_DUAL_FLOW_PLAN.md) · [复现说明](docs/TAXI_DUAL_FLOW_RUNBOOK.md)
+
 ### 快速入口
 
 - **[docs/METHODOLOGY.md](docs/METHODOLOGY.md)** — 当前方法与每一步的数据流
