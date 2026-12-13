@@ -79,3 +79,5 @@ python scripts/04_grid_profiles.py
 钟点偏差、L1 仿射、中位数截距和残差门见 [cell_affine_next.md](cell_affine_next.md)。
 钟点偏差是否靠局部碰上，见 [cell_affine_robust.md](cell_affine_robust.md)。
 种子 45 和 46 的工作日核对见 [cell_affine_seedcheck.md](cell_affine_seedcheck.md)。
+分城斜率、收缩和只许更小见 [beta_heterogeneity.md](beta_heterogeneity.md)。
+每个种子各估各城的斜率见 [beta_per_seed.md](beta_per_seed.md)。
