@@ -76,3 +76,4 @@ python scripts/04_grid_profiles.py
 四小时补一半和只微调、PR 29、PR 30 的对照见 [four_hour_compare.md](four_hour_compare.md)。
 相等算赢和滑动平均见 [tie_ma.md](tie_ma.md)。
 非负裁剪、纯乘法和 L1/Huber 的对照见 [cell_affine_reform.md](cell_affine_reform.md)。
+钟点偏差、L1 仿射、中位数截距和残差门见 [cell_affine_next.md](cell_affine_next.md)。
