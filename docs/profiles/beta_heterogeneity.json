@@ -1,0 +1,1397 @@
+{
+  "passed": true,
+  "failures": [],
+  "protocol": "docs/BETA_HETEROGENEITY_PLAN.md",
+  "coefficients": {
+    "n": {
+      "ny": 6265,
+      "chi": 3963,
+      "pool": 10228
+    },
+    "beta": {
+      "ny": 0.5569426622672518,
+      "chi": 0.4026362582477974,
+      "pool": 0.5047460097946708
+    },
+    "bootstrap": {
+      "reps": 2000,
+      "seed": 0,
+      "days": {
+        "ny": 42,
+        "chi": 42
+      },
+      "finite": true,
+      "beta_ny": {
+        "point": 0.5569426622672518,
+        "low": 0.49371228938628064,
+        "high": 0.6079483552023408
+      },
+      "beta_chi": {
+        "point": 0.4026362582477974,
+        "low": 0.30095774209401127,
+        "high": 0.48529714837399734
+      },
+      "beta_pool": {
+        "point": 0.5047460097946708,
+        "low": 0.44942719090210653,
+        "high": 0.5507105502310807
+      },
+      "delta": {
+        "point": 0.15430640401945434,
+        "low": 0.050689123213609015,
+        "high": 0.26694240381995077
+      },
+      "word": "两城保持比例不同"
+    },
+    "pool_adopted": true,
+    "city": {
+      "ny": 0.5569426622672518,
+      "chi": 0.4026362582477974,
+      "adopted": true
+    },
+    "smaller": {
+      "ny": 0.5047460097946708,
+      "chi": 0.4026362582477974,
+      "adopted": true
+    },
+    "shrinkage": {
+      "1000": {
+        "ny": {
+          "n": 6265,
+          "m": 1000,
+          "weight": 0.8623537508602891,
+          "beta": 0.549757988836752
+        },
+        "chi": {
+          "n": 3963,
+          "m": 1000,
+          "weight": 0.7985089663509973,
+          "beta": 0.4232104576326198
+        }
+      },
+      "2000": {
+        "ny": {
+          "n": 6265,
+          "m": 2000,
+          "weight": 0.7580157289776165,
+          "beta": 0.5443118933688655
+        },
+        "chi": {
+          "n": 3963,
+          "m": 2000,
+          "weight": 0.664598356531947,
+          "beta": 0.4368840367307333
+        }
+      },
+      "4000": {
+        "ny": {
+          "n": 6265,
+          "m": 4000,
+          "weight": 0.6103263516804676,
+          "beta": 0.5366030022681945
+        },
+        "chi": {
+          "n": 3963,
+          "m": 4000,
+          "weight": 0.4976767549918372,
+          "beta": 0.45392835999180015
+        }
+      }
+    },
+    "empty_days": {
+      "ny": 0,
+      "chi": 0
+    }
+  },
+  "runs": [
+    {
+      "source": "ny",
+      "seed": 42,
+      "new2": {
+        "weekday_mae": 1.3618952890020475,
+        "weekday_rmse": 4.505809783350058,
+        "weekend_mae": 1.2141234702431032,
+        "weekday_hours": 1032.0
+      },
+      "persist": {
+        "weekday_mae": 1.3300104760217848,
+        "weekday_rmse": 4.341115320264837,
+        "weekend_mae": 1.2065480488320144,
+        "weekday_hours": 1032.0,
+        "fired": 5005.0,
+        "rate": 0.09699612403100775,
+        "fired_base_mae": 9.67015547545911,
+        "fired_new_mae": 8.309244129186249
+      },
+      "city": {
+        "weekday_mae": 1.3299636840288918,
+        "weekday_rmse": 4.338574212241415,
+        "weekend_mae": 1.2076301689562345,
+        "weekday_hours": 1032.0,
+        "fired": 5005.0,
+        "rate": 0.09699612403100775,
+        "fired_base_mae": 9.67015547545911,
+        "fired_new_mae": 8.307246947829638
+      },
+      "smaller": {
+        "weekday_mae": 1.3300104760217848,
+        "weekday_rmse": 4.341115320264837,
+        "weekend_mae": 1.2065480488320144,
+        "weekday_hours": 1032.0,
+        "fired": 5005.0,
+        "rate": 0.09699612403100775,
+        "fired_base_mae": 9.67015547545911,
+        "fired_new_mae": 8.309244129186249
+      }
+    },
+    {
+      "source": "ny",
+      "seed": 43,
+      "new2": {
+        "weekday_mae": 1.344603475675989,
+        "weekday_rmse": 4.4910238157446045,
+        "weekend_mae": 1.2010177214429782,
+        "weekday_hours": 1032.0
+      },
+      "persist": {
+        "weekday_mae": 1.3167654351130629,
+        "weekday_rmse": 4.34127898698461,
+        "weekend_mae": 1.1948391360968458,
+        "weekday_hours": 1032.0,
+        "fired": 4726.0,
+        "rate": 0.0915891472868217,
+        "fired_base_mae": 9.833340575241468,
+        "fired_new_mae": 8.575009306258282
+      },
+      "city": {
+        "weekday_mae": 1.316660986180224,
+        "weekday_rmse": 4.339158809414048,
+        "weekend_mae": 1.1957967764596618,
+        "weekday_hours": 1032.0,
+        "fired": 4726.0,
+        "rate": 0.0915891472868217,
+        "fired_base_mae": 9.833340575241468,
+        "fired_new_mae": 8.570288020005908
+      },
+      "smaller": {
+        "weekday_mae": 1.3167654351130629,
+        "weekday_rmse": 4.34127898698461,
+        "weekend_mae": 1.1948391360968458,
+        "weekday_hours": 1032.0,
+        "fired": 4726.0,
+        "rate": 0.0915891472868217,
+        "fired_base_mae": 9.833340575241468,
+        "fired_new_mae": 8.575009306258282
+      }
+    },
+    {
+      "source": "ny",
+      "seed": 44,
+      "new2": {
+        "weekday_mae": 1.352035141434184,
+        "weekday_rmse": 4.530055569641508,
+        "weekend_mae": 1.1992235571989474,
+        "weekday_hours": 1032.0
+      },
+      "persist": {
+        "weekday_mae": 1.322967376482187,
+        "weekday_rmse": 4.368391524258756,
+        "weekend_mae": 1.1954103882159701,
+        "weekday_hours": 1032.0,
+        "fired": 4883.0,
+        "rate": 0.09463178294573643,
+        "fired_base_mae": 9.628224789145737,
+        "fired_new_mae": 8.356553230655999
+      },
+      "city": {
+        "weekday_mae": 1.3231072836093667,
+        "weekday_rmse": 4.366105432955877,
+        "weekend_mae": 1.1963268703564771,
+        "weekday_hours": 1032.0,
+        "fired": 4883.0,
+        "rate": 0.09463178294573643,
+        "fired_base_mae": 9.628224789145737,
+        "fired_new_mae": 8.362673959743974
+      },
+      "smaller": {
+        "weekday_mae": 1.322967376482187,
+        "weekday_rmse": 4.368391524258756,
+        "weekend_mae": 1.1954103882159701,
+        "weekday_hours": 1032.0,
+        "fired": 4883.0,
+        "rate": 0.09463178294573643,
+        "fired_base_mae": 9.628224789145737,
+        "fired_new_mae": 8.356553230655999
+      }
+    },
+    {
+      "source": "ny",
+      "seed": 45,
+      "new2": {
+        "weekday_mae": 1.3561527296992442,
+        "weekday_rmse": 4.543100167857558,
+        "weekend_mae": 1.2213956395386376,
+        "weekday_hours": 1032.0
+      },
+      "persist": {
+        "weekday_mae": 1.3212364204271256,
+        "weekday_rmse": 4.343351349525564,
+        "weekend_mae": 1.2102131017549074,
+        "weekday_hours": 1032.0,
+        "fired": 4795.0,
+        "rate": 0.09292635658914729,
+        "fired_base_mae": 10.39201459410862,
+        "fired_new_mae": 8.836443863775548
+      },
+      "city": {
+        "weekday_mae": 1.3209506898508554,
+        "weekday_rmse": 4.3387170841486835,
+        "weekend_mae": 1.2107042559258472,
+        "weekday_hours": 1032.0,
+        "fired": 4795.0,
+        "rate": 0.09292635658914729,
+        "fired_base_mae": 10.39201459410862,
+        "fired_new_mae": 8.823714164375106
+      },
+      "smaller": {
+        "weekday_mae": 1.3212364204271256,
+        "weekday_rmse": 4.343351349525564,
+        "weekend_mae": 1.2102131017549074,
+        "weekday_hours": 1032.0,
+        "fired": 4795.0,
+        "rate": 0.09292635658914729,
+        "fired_base_mae": 10.39201459410862,
+        "fired_new_mae": 8.836443863775548
+      }
+    },
+    {
+      "source": "ny",
+      "seed": 46,
+      "new2": {
+        "weekday_mae": 1.3600627458932106,
+        "weekday_rmse": 4.585206168530702,
+        "weekend_mae": 1.2056136643715398,
+        "weekday_hours": 1032.0
+      },
+      "persist": {
+        "weekday_mae": 1.3275798017404494,
+        "weekday_rmse": 4.3978929622782905,
+        "weekend_mae": 1.1999938359881808,
+        "weekday_hours": 1032.0,
+        "fired": 4728.0,
+        "rate": 0.09162790697674418,
+        "fired_base_mae": 10.175561620166832,
+        "fired_new_mae": 8.707893163802726
+      },
+      "city": {
+        "weekday_mae": 1.3271956554683184,
+        "weekday_rmse": 4.3936951821378,
+        "weekend_mae": 1.2007933250373577,
+        "weekday_hours": 1032.0,
+        "fired": 4728.0,
+        "rate": 0.09162790697674418,
+        "fired_base_mae": 10.175561620166832,
+        "fired_new_mae": 8.690536382238069
+      },
+      "smaller": {
+        "weekday_mae": 1.3275798017404494,
+        "weekday_rmse": 4.3978929622782905,
+        "weekend_mae": 1.1999938359881808,
+        "weekday_hours": 1032.0,
+        "fired": 4728.0,
+        "rate": 0.09162790697674418,
+        "fired_base_mae": 10.175561620166832,
+        "fired_new_mae": 8.707893163802726
+      }
+    },
+    {
+      "source": "ny",
+      "seed": 47,
+      "new2": {
+        "weekday_mae": 1.310638423447755,
+        "weekday_rmse": 4.372987050077298,
+        "weekend_mae": 1.1944343818687317,
+        "weekday_hours": 1032.0
+      },
+      "persist": {
+        "weekday_mae": 1.291551831927706,
+        "weekday_rmse": 4.271325122711656,
+        "weekend_mae": 1.1916899946534054,
+        "weekday_hours": 1032.0,
+        "fired": 4628.0,
+        "rate": 0.08968992248062016,
+        "fired_base_mae": 8.713593918889138,
+        "fired_new_mae": 7.832575330540179
+      },
+      "city": {
+        "weekday_mae": 1.2919312877569116,
+        "weekday_rmse": 4.271552554859865,
+        "weekend_mae": 1.1929242729049343,
+        "weekday_hours": 1032.0,
+        "fired": 4628.0,
+        "rate": 0.08968992248062016,
+        "fired_base_mae": 8.713593918889138,
+        "fired_new_mae": 7.850090644295204
+      },
+      "smaller": {
+        "weekday_mae": 1.291551831927706,
+        "weekday_rmse": 4.271325122711656,
+        "weekend_mae": 1.1916899946534054,
+        "weekday_hours": 1032.0,
+        "fired": 4628.0,
+        "rate": 0.08968992248062016,
+        "fired_base_mae": 8.713593918889138,
+        "fired_new_mae": 7.832575330540179
+      }
+    },
+    {
+      "source": "ny",
+      "seed": 48,
+      "new2": {
+        "weekday_mae": 1.339759051541415,
+        "weekday_rmse": 4.562865961378088,
+        "weekend_mae": 1.195280052784142,
+        "weekday_hours": 1032.0
+      },
+      "persist": {
+        "weekday_mae": 1.3057567456181853,
+        "weekday_rmse": 4.353958423854815,
+        "weekend_mae": 1.1870198943170935,
+        "weekday_hours": 1032.0,
+        "fired": 4747.0,
+        "rate": 0.09199612403100775,
+        "fired_base_mae": 10.435507175367775,
+        "fired_new_mae": 8.905338942685232
+      },
+      "city": {
+        "weekday_mae": 1.3052438964664648,
+        "weekday_rmse": 4.348275723739091,
+        "weekend_mae": 1.18771789495462,
+        "weekday_hours": 1032.0,
+        "fired": 4747.0,
+        "rate": 0.09199612403100775,
+        "fired_base_mae": 10.435507175367775,
+        "fired_new_mae": 8.882259758529514
+      },
+      "smaller": {
+        "weekday_mae": 1.3057567456181853,
+        "weekday_rmse": 4.353958423854815,
+        "weekend_mae": 1.1870198943170935,
+        "weekday_hours": 1032.0,
+        "fired": 4747.0,
+        "rate": 0.09199612403100775,
+        "fired_base_mae": 10.435507175367775,
+        "fired_new_mae": 8.905338942685232
+      }
+    },
+    {
+      "source": "chi",
+      "seed": 42,
+      "new2": {
+        "weekday_mae": 1.2981669175834876,
+        "weekday_rmse": 4.445374059114786,
+        "weekend_mae": 1.1627411290569445,
+        "weekday_hours": 1032.0
+      },
+      "persist": {
+        "weekday_mae": 1.2923653002769862,
+        "weekday_rmse": 4.424692731572201,
+        "weekend_mae": 1.16150778819498,
+        "weekday_hours": 1032.0,
+        "fired": 3242.0,
+        "rate": 0.06282945736434109,
+        "fired_base_mae": 9.010435786254572,
+        "fired_new_mae": 8.628151796284168
+      },
+      "city": {
+        "weekday_mae": 1.291420443909553,
+        "weekday_rmse": 4.419942669544634,
+        "weekend_mae": 1.160407400327489,
+        "weekday_hours": 1032.0,
+        "fired": 3242.0,
+        "rate": 0.06282945736434109,
+        "fired_base_mae": 9.010435786254572,
+        "fired_new_mae": 8.565892698000217
+      },
+      "smaller": {
+        "weekday_mae": 1.291420443909553,
+        "weekday_rmse": 4.419942669544634,
+        "weekend_mae": 1.160407400327489,
+        "weekday_hours": 1032.0,
+        "fired": 3242.0,
+        "rate": 0.06282945736434109,
+        "fired_base_mae": 9.010435786254572,
+        "fired_new_mae": 8.565892698000217
+      }
+    },
+    {
+      "source": "chi",
+      "seed": 43,
+      "new2": {
+        "weekday_mae": 1.3149473059723884,
+        "weekday_rmse": 4.3882359121633385,
+        "weekend_mae": 1.1857998135873158,
+        "weekday_hours": 1032.0
+      },
+      "persist": {
+        "weekday_mae": 1.3022032281105356,
+        "weekday_rmse": 4.323744776015845,
+        "weekend_mae": 1.1817392425452524,
+        "weekday_hours": 1032.0,
+        "fired": 3499.0,
+        "rate": 0.06781007751937984,
+        "fired_base_mae": 9.883246985599758,
+        "fired_new_mae": 9.105184427966016
+      },
+      "city": {
+        "weekday_mae": 1.3020480683431237,
+        "weekday_rmse": 4.324020345589958,
+        "weekend_mae": 1.1810303057070815,
+        "weekday_hours": 1032.0,
+        "fired": 3499.0,
+        "rate": 0.06781007751937984,
+        "fired_base_mae": 9.883246985599758,
+        "fired_new_mae": 9.095711478508013
+      },
+      "smaller": {
+        "weekday_mae": 1.3020480683431237,
+        "weekday_rmse": 4.324020345589958,
+        "weekend_mae": 1.1810303057070815,
+        "weekday_hours": 1032.0,
+        "fired": 3499.0,
+        "rate": 0.06781007751937984,
+        "fired_base_mae": 9.883246985599758,
+        "fired_new_mae": 9.095711478508013
+      }
+    },
+    {
+      "source": "chi",
+      "seed": 44,
+      "new2": {
+        "weekday_mae": 1.3319287075360924,
+        "weekday_rmse": 4.509962116153092,
+        "weekend_mae": 1.2069379494847536,
+        "weekday_hours": 1032.0
+      },
+      "persist": {
+        "weekday_mae": 1.318795033399565,
+        "weekday_rmse": 4.449736134069112,
+        "weekend_mae": 1.201669738060547,
+        "weekday_hours": 1032.0,
+        "fired": 3591.0,
+        "rate": 0.06959302325581396,
+        "fired_base_mae": 9.377504615536035,
+        "fired_new_mae": 8.596199128557048
+      },
+      "city": {
+        "weekday_mae": 1.3186783523123518,
+        "weekday_rmse": 4.449679167626439,
+        "weekend_mae": 1.2011195038408733,
+        "weekday_hours": 1032.0,
+        "fired": 3591.0,
+        "rate": 0.06959302325581396,
+        "fired_base_mae": 9.377504615536035,
+        "fired_new_mae": 8.589257919819948
+      },
+      "smaller": {
+        "weekday_mae": 1.3186783523123518,
+        "weekday_rmse": 4.449679167626439,
+        "weekend_mae": 1.2011195038408733,
+        "weekday_hours": 1032.0,
+        "fired": 3591.0,
+        "rate": 0.06959302325581396,
+        "fired_base_mae": 9.377504615536035,
+        "fired_new_mae": 8.589257919819948
+      }
+    },
+    {
+      "source": "chi",
+      "seed": 45,
+      "new2": {
+        "weekday_mae": 1.3123856568942072,
+        "weekday_rmse": 4.38969944496292,
+        "weekend_mae": 1.1961001754924652,
+        "weekday_hours": 1032.0
+      },
+      "persist": {
+        "weekday_mae": 1.3005540460897327,
+        "weekday_rmse": 4.331540658440422,
+        "weekend_mae": 1.1878131775307774,
+        "weekday_hours": 1032.0,
+        "fired": 3634.0,
+        "rate": 0.07042635658914728,
+        "fired_base_mae": 9.440204705536116,
+        "fired_new_mae": 8.744685710903477
+      },
+      "city": {
+        "weekday_mae": 1.3002056440687075,
+        "weekday_rmse": 4.33068631881042,
+        "weekend_mae": 1.1874426129214044,
+        "weekday_hours": 1032.0,
+        "fired": 3634.0,
+        "rate": 0.07042635658914728,
+        "fired_base_mae": 9.440204705536116,
+        "fired_new_mae": 8.724204964249793
+      },
+      "smaller": {
+        "weekday_mae": 1.3002056440687075,
+        "weekday_rmse": 4.33068631881042,
+        "weekend_mae": 1.1874426129214044,
+        "weekday_hours": 1032.0,
+        "fired": 3634.0,
+        "rate": 0.07042635658914728,
+        "fired_base_mae": 9.440204705536116,
+        "fired_new_mae": 8.724204964249793
+      }
+    },
+    {
+      "source": "chi",
+      "seed": 46,
+      "new2": {
+        "weekday_mae": 1.3051103408505103,
+        "weekday_rmse": 4.3647688020107145,
+        "weekend_mae": 1.1915528518240095,
+        "weekday_hours": 1032.0
+      },
+      "persist": {
+        "weekday_mae": 1.2919120173560819,
+        "weekday_rmse": 4.291665615400495,
+        "weekend_mae": 1.1823938748055118,
+        "weekday_hours": 1032.0,
+        "fired": 3525.0,
+        "rate": 0.06831395348837209,
+        "fired_base_mae": 9.699010230009732,
+        "fired_new_mae": 8.899158128400162
+      },
+      "city": {
+        "weekday_mae": 1.2920014088083924,
+        "weekday_rmse": 4.2937533484117685,
+        "weekend_mae": 1.1822586463608558,
+        "weekday_hours": 1032.0,
+        "fired": 3525.0,
+        "rate": 0.06831395348837209,
+        "fired_base_mae": 9.699010230009732,
+        "fired_new_mae": 8.904575478643668
+      },
+      "smaller": {
+        "weekday_mae": 1.2920014088083924,
+        "weekday_rmse": 4.2937533484117685,
+        "weekend_mae": 1.1822586463608558,
+        "weekday_hours": 1032.0,
+        "fired": 3525.0,
+        "rate": 0.06831395348837209,
+        "fired_base_mae": 9.699010230009732,
+        "fired_new_mae": 8.904575478643668
+      }
+    },
+    {
+      "source": "chi",
+      "seed": 47,
+      "new2": {
+        "weekday_mae": 1.3024384467382666,
+        "weekday_rmse": 4.36515053745622,
+        "weekend_mae": 1.1848456278571724,
+        "weekday_hours": 1032.0
+      },
+      "persist": {
+        "weekday_mae": 1.2916779315712044,
+        "weekday_rmse": 4.311015867252217,
+        "weekend_mae": 1.1784963508454223,
+        "weekday_hours": 1032.0,
+        "fired": 3656.0,
+        "rate": 0.07085271317829457,
+        "fired_base_mae": 9.28627562563569,
+        "fired_new_mae": 8.657527186891583
+      },
+      "city": {
+        "weekday_mae": 1.2912023585267458,
+        "weekday_rmse": 4.310105960061061,
+        "weekend_mae": 1.1779585535105679,
+        "weekday_hours": 1032.0,
+        "fired": 3656.0,
+        "rate": 0.07085271317829457,
+        "fired_base_mae": 9.28627562563569,
+        "fired_new_mae": 8.629738943989656
+      },
+      "smaller": {
+        "weekday_mae": 1.2912023585267458,
+        "weekday_rmse": 4.310105960061061,
+        "weekend_mae": 1.1779585535105679,
+        "weekday_hours": 1032.0,
+        "fired": 3656.0,
+        "rate": 0.07085271317829457,
+        "fired_base_mae": 9.28627562563569,
+        "fired_new_mae": 8.629738943989656
+      }
+    },
+    {
+      "source": "chi",
+      "seed": 48,
+      "new2": {
+        "weekday_mae": 1.2891660277582888,
+        "weekday_rmse": 4.339846396128364,
+        "weekend_mae": 1.1824524834307422,
+        "weekday_hours": 1032.0
+      },
+      "persist": {
+        "weekday_mae": 1.2769922110820844,
+        "weekday_rmse": 4.278135826374821,
+        "weekend_mae": 1.1752997569843717,
+        "weekday_hours": 1032.0,
+        "fired": 3455.0,
+        "rate": 0.06695736434108528,
+        "fired_base_mae": 9.713170812686538,
+        "fired_new_mae": 8.960458970823298
+      },
+      "city": {
+        "weekday_mae": 1.277110946712506,
+        "weekday_rmse": 4.278564924587317,
+        "weekend_mae": 1.1749301926435443,
+        "weekday_hours": 1032.0,
+        "fired": 3455.0,
+        "rate": 0.06695736434108528,
+        "fired_base_mae": 9.713170812686538,
+        "fired_new_mae": 8.9678004412468
+      },
+      "smaller": {
+        "weekday_mae": 1.277110946712506,
+        "weekday_rmse": 4.278564924587317,
+        "weekend_mae": 1.1749301926435443,
+        "weekday_hours": 1032.0,
+        "fired": 3455.0,
+        "rate": 0.06695736434108528,
+        "fired_base_mae": 9.713170812686538,
+        "fired_new_mae": 8.9678004412468
+      }
+    }
+  ],
+  "validation_runs": [
+    {
+      "source": "ny",
+      "seed": 42,
+      "new2": {
+        "weekday_mae": 1.6035823023867775,
+        "weekday_rmse": 5.114915612339013,
+        "weekend_mae": 1.3926772317735223,
+        "weekday_hours": 1008.0
+      },
+      "persist": {
+        "weekday_mae": 1.5646530558501086,
+        "weekday_rmse": 4.939146441646432,
+        "weekend_mae": 1.386132135314216,
+        "weekday_hours": 1008.0,
+        "fired": 6265.0,
+        "rate": 0.12430555555555556,
+        "fired_base_mae": 9.66046438183509,
+        "fired_new_mae": 8.363924738522208
+      },
+      "city": {
+        "weekday_mae": 1.5643746832938858,
+        "weekday_rmse": 4.9375609357701595,
+        "weekend_mae": 1.387329602907144,
+        "weekday_hours": 1008.0,
+        "fired": 6265.0,
+        "rate": 0.12430555555555556,
+        "fired_base_mae": 9.66046438183509,
+        "fired_new_mae": 8.354653532761443
+      },
+      "smaller": {
+        "weekday_mae": 1.5646530558501086,
+        "weekday_rmse": 4.939146441646432,
+        "weekend_mae": 1.386132135314216,
+        "weekday_hours": 1008.0,
+        "fired": 6265.0,
+        "rate": 0.12430555555555556,
+        "fired_base_mae": 9.66046438183509,
+        "fired_new_mae": 8.363924738522208
+      }
+    },
+    {
+      "source": "ny",
+      "seed": 43,
+      "new2": {
+        "weekday_mae": 1.5812844684440965,
+        "weekday_rmse": 5.082720315266431,
+        "weekend_mae": 1.3844289618153858,
+        "weekday_hours": 1008.0
+      },
+      "persist": {
+        "weekday_mae": 1.5439055103307697,
+        "weekday_rmse": 4.909232264340244,
+        "weekend_mae": 1.3795105402816201,
+        "weekday_hours": 1008.0,
+        "fired": 5819.0,
+        "rate": 0.1154563492063492,
+        "fired_base_mae": 10.073162061737907,
+        "fired_new_mae": 8.732838314686118
+      },
+      "city": {
+        "weekday_mae": 1.5430565972683667,
+        "weekday_rmse": 4.9068597069776185,
+        "weekend_mae": 1.3807234161503688,
+        "weekday_hours": 1008.0,
+        "fired": 5819.0,
+        "rate": 0.1154563492063492,
+        "fired_base_mae": 10.073162061737907,
+        "fired_new_mae": 8.702398238393169
+      },
+      "smaller": {
+        "weekday_mae": 1.5439055103307697,
+        "weekday_rmse": 4.909232264340244,
+        "weekend_mae": 1.3795105402816201,
+        "weekday_hours": 1008.0,
+        "fired": 5819.0,
+        "rate": 0.1154563492063492,
+        "fired_base_mae": 10.073162061737907,
+        "fired_new_mae": 8.732838314686118
+      }
+    },
+    {
+      "source": "ny",
+      "seed": 44,
+      "new2": {
+        "weekday_mae": 1.6007801995700803,
+        "weekday_rmse": 5.169344077384937,
+        "weekend_mae": 1.3821750285172725,
+        "weekday_hours": 1008.0
+      },
+      "persist": {
+        "weekday_mae": 1.5591075681459527,
+        "weekday_rmse": 4.98342449836957,
+        "weekend_mae": 1.379656303788292,
+        "weekday_hours": 1008.0,
+        "fired": 6184.0,
+        "rate": 0.1226984126984127,
+        "fired_base_mae": 10.026780992746394,
+        "fired_new_mae": 8.62069357644096
+      },
+      "city": {
+        "weekday_mae": 1.558727286630902,
+        "weekday_rmse": 4.981134188860955,
+        "weekend_mae": 1.3809930913464679,
+        "weekday_hours": 1008.0,
+        "fired": 6184.0,
+        "rate": 0.1226984126984127,
+        "fired_base_mae": 10.026780992746394,
+        "fired_new_mae": 8.607862396006878
+      },
+      "smaller": {
+        "weekday_mae": 1.5591075681459527,
+        "weekday_rmse": 4.98342449836957,
+        "weekend_mae": 1.379656303788292,
+        "weekday_hours": 1008.0,
+        "fired": 6184.0,
+        "rate": 0.1226984126984127,
+        "fired_base_mae": 10.026780992746394,
+        "fired_new_mae": 8.62069357644096
+      }
+    },
+    {
+      "source": "ny",
+      "seed": 45,
+      "new2": {
+        "weekday_mae": 1.593388046148091,
+        "weekday_rmse": 5.129939028639872,
+        "weekend_mae": 1.3961031454204726,
+        "weekday_hours": 1008.0
+      },
+      "persist": {
+        "weekday_mae": 1.5489827510981347,
+        "weekday_rmse": 4.914914739993473,
+        "weekend_mae": 1.3859933959067876,
+        "weekday_hours": 1008.0,
+        "fired": 5868.0,
+        "rate": 0.11642857142857142,
+        "fired_base_mae": 10.528378585333392,
+        "fired_new_mae": 8.949402572391397
+      },
+      "city": {
+        "weekday_mae": 1.5484024891685457,
+        "weekday_rmse": 4.910424319530143,
+        "weekend_mae": 1.386730050322796,
+        "weekday_hours": 1008.0,
+        "fired": 5868.0,
+        "rate": 0.11642857142857142,
+        "fired_base_mae": 10.528378585333392,
+        "fired_new_mae": 8.928769454944183
+      },
+      "smaller": {
+        "weekday_mae": 1.5489827510981347,
+        "weekday_rmse": 4.914914739993473,
+        "weekend_mae": 1.3859933959067876,
+        "weekday_hours": 1008.0,
+        "fired": 5868.0,
+        "rate": 0.11642857142857142,
+        "fired_base_mae": 10.528378585333392,
+        "fired_new_mae": 8.949402572391397
+      }
+    },
+    {
+      "source": "ny",
+      "seed": 46,
+      "new2": {
+        "weekday_mae": 1.6048590931611322,
+        "weekday_rmse": 5.188912134161328,
+        "weekend_mae": 1.3890621152467426,
+        "weekday_hours": 1008.0
+      },
+      "persist": {
+        "weekday_mae": 1.5604474676664968,
+        "weekday_rmse": 4.971510550934711,
+        "weekend_mae": 1.3810384005596519,
+        "weekday_hours": 1008.0,
+        "fired": 5948.0,
+        "rate": 0.11801587301587302,
+        "fired_base_mae": 10.462662621320622,
+        "fired_new_mae": 8.904701604305048
+      },
+      "city": {
+        "weekday_mae": 1.5596436606862343,
+        "weekday_rmse": 4.966723211987788,
+        "weekend_mae": 1.382044605845748,
+        "weekday_hours": 1008.0,
+        "fired": 5948.0,
+        "rate": 0.11801587301587302,
+        "fired_base_mae": 10.462662621320622,
+        "fired_new_mae": 8.876504033815193
+      },
+      "smaller": {
+        "weekday_mae": 1.5604474676664968,
+        "weekday_rmse": 4.971510550934711,
+        "weekend_mae": 1.3810384005596519,
+        "weekday_hours": 1008.0,
+        "fired": 5948.0,
+        "rate": 0.11801587301587302,
+        "fired_base_mae": 10.462662621320622,
+        "fired_new_mae": 8.904701604305048
+      }
+    },
+    {
+      "source": "ny",
+      "seed": 47,
+      "new2": {
+        "weekday_mae": 1.5579081046007346,
+        "weekday_rmse": 5.001599771255876,
+        "weekend_mae": 1.374128091458143,
+        "weekday_hours": 1008.0
+      },
+      "persist": {
+        "weekday_mae": 1.5220632184533587,
+        "weekday_rmse": 4.84250839865317,
+        "weekend_mae": 1.3725431387264988,
+        "weekday_hours": 1008.0,
+        "fired": 6040.0,
+        "rate": 0.11984126984126985,
+        "fired_base_mae": 9.729430144469925,
+        "fired_new_mae": 8.491143627256863
+      },
+      "city": {
+        "weekday_mae": 1.5215897534545795,
+        "weekday_rmse": 4.841292406610225,
+        "weekend_mae": 1.3740925730943265,
+        "weekday_hours": 1008.0,
+        "fired": 6040.0,
+        "rate": 0.11984126984126985,
+        "fired_base_mae": 9.729430144469925,
+        "fired_new_mae": 8.474787449643408
+      },
+      "smaller": {
+        "weekday_mae": 1.5220632184533587,
+        "weekday_rmse": 4.84250839865317,
+        "weekend_mae": 1.3725431387264988,
+        "weekday_hours": 1008.0,
+        "fired": 6040.0,
+        "rate": 0.11984126984126985,
+        "fired_base_mae": 9.729430144469925,
+        "fired_new_mae": 8.491143627256863
+      }
+    },
+    {
+      "source": "ny",
+      "seed": 48,
+      "new2": {
+        "weekday_mae": 1.5863419119247149,
+        "weekday_rmse": 5.1910343857559464,
+        "weekend_mae": 1.3848044919360136,
+        "weekday_hours": 1008.0
+      },
+      "persist": {
+        "weekday_mae": 1.5455890707178572,
+        "weekday_rmse": 4.975520860964569,
+        "weekend_mae": 1.3739839213284706,
+        "weekday_hours": 1008.0,
+        "fired": 6013.0,
+        "rate": 0.11930555555555555,
+        "fired_base_mae": 10.419379356003526,
+        "fired_new_mae": 9.005222556592564
+      },
+      "city": {
+        "weekday_mae": 1.5449776808257205,
+        "weekday_rmse": 4.9710665086553885,
+        "weekend_mae": 1.3747456490153434,
+        "weekday_hours": 1008.0,
+        "fired": 6013.0,
+        "rate": 0.11930555555555555,
+        "fired_base_mae": 10.419379356003526,
+        "fired_new_mae": 8.984006829113161
+      },
+      "smaller": {
+        "weekday_mae": 1.5455890707178572,
+        "weekday_rmse": 4.975520860964569,
+        "weekend_mae": 1.3739839213284706,
+        "weekday_hours": 1008.0,
+        "fired": 6013.0,
+        "rate": 0.11930555555555555,
+        "fired_base_mae": 10.419379356003526,
+        "fired_new_mae": 9.005222556592564
+      }
+    },
+    {
+      "source": "chi",
+      "seed": 42,
+      "new2": {
+        "weekday_mae": 1.503730781423893,
+        "weekday_rmse": 4.9526697861707625,
+        "weekend_mae": 1.333267758567329,
+        "weekday_hours": 1008.0
+      },
+      "persist": {
+        "weekday_mae": 1.491251791788169,
+        "weekday_rmse": 4.907469331107458,
+        "weekend_mae": 1.3326640870799564,
+        "weekday_hours": 1008.0,
+        "fired": 3963.0,
+        "rate": 0.07863095238095238,
+        "fired_base_mae": 10.016582588191211,
+        "fired_new_mae": 9.359551030928618
+      },
+      "city": {
+        "weekday_mae": 1.4910293314398633,
+        "weekday_rmse": 4.904347170833711,
+        "weekend_mae": 1.3311741609852867,
+        "weekday_hours": 1008.0,
+        "fired": 3963.0,
+        "rate": 0.07863095238095238,
+        "fired_base_mae": 10.016582588191211,
+        "fired_new_mae": 9.347838266246288
+      },
+      "smaller": {
+        "weekday_mae": 1.4910293314398633,
+        "weekday_rmse": 4.904347170833711,
+        "weekend_mae": 1.3311741609852867,
+        "weekday_hours": 1008.0,
+        "fired": 3963.0,
+        "rate": 0.07863095238095238,
+        "fired_base_mae": 10.016582588191211,
+        "fired_new_mae": 9.347838266246288
+      }
+    },
+    {
+      "source": "chi",
+      "seed": 43,
+      "new2": {
+        "weekday_mae": 1.5200043862849972,
+        "weekday_rmse": 4.896882369938778,
+        "weekend_mae": 1.3495992155426966,
+        "weekday_hours": 1008.0
+      },
+      "persist": {
+        "weekday_mae": 1.5009748733493244,
+        "weekday_rmse": 4.805464408303762,
+        "weekend_mae": 1.3484023677725823,
+        "weekday_hours": 1008.0,
+        "fired": 4140.0,
+        "rate": 0.08214285714285714,
+        "fired_base_mae": 10.551196690438827,
+        "fired_new_mae": 9.592109238480923
+      },
+      "city": {
+        "weekday_mae": 1.5018428912086326,
+        "weekday_rmse": 4.808632089062933,
+        "weekend_mae": 1.3468048512045832,
+        "weekday_hours": 1008.0,
+        "fired": 4140.0,
+        "rate": 0.08214285714285714,
+        "fired_base_mae": 10.551196690438827,
+        "fired_new_mae": 9.635857338590062
+      },
+      "smaller": {
+        "weekday_mae": 1.5018428912086326,
+        "weekday_rmse": 4.808632089062933,
+        "weekend_mae": 1.3468048512045832,
+        "weekday_hours": 1008.0,
+        "fired": 4140.0,
+        "rate": 0.08214285714285714,
+        "fired_base_mae": 10.551196690438827,
+        "fired_new_mae": 9.635857338590062
+      }
+    },
+    {
+      "source": "chi",
+      "seed": 44,
+      "new2": {
+        "weekday_mae": 1.5380767286615116,
+        "weekday_rmse": 5.021617292399272,
+        "weekend_mae": 1.362405198397051,
+        "weekday_hours": 1008.0
+      },
+      "persist": {
+        "weekday_mae": 1.5233810538777146,
+        "weekday_rmse": 4.953783226430793,
+        "weekend_mae": 1.3599997511892792,
+        "weekday_hours": 1008.0,
+        "fired": 4044.0,
+        "rate": 0.08023809523809523,
+        "fired_base_mae": 10.150478421465094,
+        "fired_new_mae": 9.39223393143345
+      },
+      "city": {
+        "weekday_mae": 1.5235856333992914,
+        "weekday_rmse": 4.953441958441882,
+        "weekend_mae": 1.3587307413643945,
+        "weekday_hours": 1008.0,
+        "fired": 4044.0,
+        "rate": 0.08023809523809523,
+        "fired_base_mae": 10.150478421465094,
+        "fired_new_mae": 9.402789506273752
+      },
+      "smaller": {
+        "weekday_mae": 1.5235856333992914,
+        "weekday_rmse": 4.953441958441882,
+        "weekend_mae": 1.3587307413643945,
+        "weekday_hours": 1008.0,
+        "fired": 4044.0,
+        "rate": 0.08023809523809523,
+        "fired_base_mae": 10.150478421465094,
+        "fired_new_mae": 9.402789506273752
+      }
+    },
+    {
+      "source": "chi",
+      "seed": 45,
+      "new2": {
+        "weekday_mae": 1.5213823527092847,
+        "weekday_rmse": 4.911935487955072,
+        "weekend_mae": 1.3536592855928993,
+        "weekday_hours": 1008.0
+      },
+      "persist": {
+        "weekday_mae": 1.5031100808944557,
+        "weekday_rmse": 4.826903011027491,
+        "weekend_mae": 1.350322176110896,
+        "weekday_hours": 1008.0,
+        "fired": 4311.0,
+        "rate": 0.08553571428571428,
+        "fired_base_mae": 10.195306671437097,
+        "fired_new_mae": 9.310913456917296
+      },
+      "city": {
+        "weekday_mae": 1.5036757021951432,
+        "weekday_rmse": 4.828708377248204,
+        "weekend_mae": 1.3493073492368803,
+        "weekday_hours": 1008.0,
+        "fired": 4311.0,
+        "rate": 0.08553571428571428,
+        "fired_base_mae": 10.195306671437097,
+        "fired_new_mae": 9.338290000205683
+      },
+      "smaller": {
+        "weekday_mae": 1.5036757021951432,
+        "weekday_rmse": 4.828708377248204,
+        "weekend_mae": 1.3493073492368803,
+        "weekday_hours": 1008.0,
+        "fired": 4311.0,
+        "rate": 0.08553571428571428,
+        "fired_base_mae": 10.195306671437097,
+        "fired_new_mae": 9.338290000205683
+      }
+    },
+    {
+      "source": "chi",
+      "seed": 46,
+      "new2": {
+        "weekday_mae": 1.513506740414957,
+        "weekday_rmse": 4.903598094625013,
+        "weekend_mae": 1.3574375252470787,
+        "weekday_hours": 1008.0
+      },
+      "persist": {
+        "weekday_mae": 1.4957077466644673,
+        "weekday_rmse": 4.805966016795858,
+        "weekend_mae": 1.3529666794433797,
+        "weekday_hours": 1008.0,
+        "fired": 4171.0,
+        "rate": 0.0827579365079365,
+        "fired_base_mae": 10.52172225812104,
+        "fired_new_mae": 9.631320234624942
+      },
+      "city": {
+        "weekday_mae": 1.496171040478432,
+        "weekday_rmse": 4.8096911111517135,
+        "weekend_mae": 1.3519459215083314,
+        "weekday_hours": 1008.0,
+        "fired": 4171.0,
+        "rate": 0.0827579365079365,
+        "fired_base_mae": 10.52172225812104,
+        "fired_new_mae": 9.65449669927291
+      },
+      "smaller": {
+        "weekday_mae": 1.496171040478432,
+        "weekday_rmse": 4.8096911111517135,
+        "weekend_mae": 1.3519459215083314,
+        "weekday_hours": 1008.0,
+        "fired": 4171.0,
+        "rate": 0.0827579365079365,
+        "fired_base_mae": 10.52172225812104,
+        "fired_new_mae": 9.65449669927291
+      }
+    },
+    {
+      "source": "chi",
+      "seed": 47,
+      "new2": {
+        "weekday_mae": 1.5033970521093234,
+        "weekday_rmse": 4.868378859286755,
+        "weekend_mae": 1.3429483765439891,
+        "weekday_hours": 1008.0
+      },
+      "persist": {
+        "weekday_mae": 1.4885186463116313,
+        "weekday_rmse": 4.803570344989561,
+        "weekend_mae": 1.3405520961442325,
+        "weekday_hours": 1008.0,
+        "fired": 4260.0,
+        "rate": 0.08452380952380953,
+        "fired_base_mae": 9.886443788672647,
+        "fired_new_mae": 9.15769528160146
+      },
+      "city": {
+        "weekday_mae": 1.4887662520382832,
+        "weekday_rmse": 4.802816843909373,
+        "weekend_mae": 1.339357575000347,
+        "weekday_hours": 1008.0,
+        "fired": 4260.0,
+        "rate": 0.08452380952380953,
+        "fired_base_mae": 9.886443788672647,
+        "fired_new_mae": 9.169823079840942
+      },
+      "smaller": {
+        "weekday_mae": 1.4887662520382832,
+        "weekday_rmse": 4.802816843909373,
+        "weekend_mae": 1.339357575000347,
+        "weekday_hours": 1008.0,
+        "fired": 4260.0,
+        "rate": 0.08452380952380953,
+        "fired_base_mae": 9.886443788672647,
+        "fired_new_mae": 9.169823079840942
+      }
+    },
+    {
+      "source": "chi",
+      "seed": 48,
+      "new2": {
+        "weekday_mae": 1.4837215708946452,
+        "weekday_rmse": 4.808898711281865,
+        "weekend_mae": 1.3405724045155465,
+        "weekday_hours": 1008.0
+      },
+      "persist": {
+        "weekday_mae": 1.4680865867969926,
+        "weekday_rmse": 4.731901342950123,
+        "weekend_mae": 1.337815760510299,
+        "weekday_hours": 1008.0,
+        "fired": 4027.0,
+        "rate": 0.07990079365079365,
+        "fired_base_mae": 10.271011013585962,
+        "fired_new_mae": 9.46089597959542
+      },
+      "city": {
+        "weekday_mae": 1.468229818026918,
+        "weekday_rmse": 4.733208074718985,
+        "weekend_mae": 1.3367310081555197,
+        "weekday_hours": 1008.0,
+        "fired": 4027.0,
+        "rate": 0.07990079365079365,
+        "fired_base_mae": 10.271011013585962,
+        "fired_new_mae": 9.468317398892994
+      },
+      "smaller": {
+        "weekday_mae": 1.468229818026918,
+        "weekday_rmse": 4.733208074718985,
+        "weekend_mae": 1.3367310081555197,
+        "weekday_hours": 1008.0,
+        "fired": 4027.0,
+        "rate": 0.07990079365079365,
+        "fired_base_mae": 10.271011013585962,
+        "fired_new_mae": 9.468317398892994
+      }
+    }
+  ],
+  "verdict": {
+    "persist_vs_new": {
+      "adopted": true,
+      "word": "更好",
+      "bootstrap": {
+        "ny": {
+          "point": -0.03188481298026329,
+          "low": -0.0468124749107235,
+          "high": -0.018740004502193885
+        },
+        "chi": {
+          "point": -0.0058016173065013835,
+          "low": -0.010932399809977376,
+          "high": -0.0011877163973505786
+        }
+      },
+      "stable": true,
+      "signs": [
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    "city_vs_new": {
+      "adopted": true,
+      "word": "更好",
+      "bootstrap": {
+        "ny": {
+          "point": -0.0319316049731564,
+          "low": -0.047665683656759786,
+          "high": -0.018138628955179165
+        },
+        "chi": {
+          "point": -0.006746473673934675,
+          "low": -0.011258896463097797,
+          "high": -0.0027648841953462934
+        }
+      },
+      "stable": true,
+      "signs": [
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    "smaller_vs_new": {
+      "adopted": true,
+      "word": "更好",
+      "bootstrap": {
+        "ny": {
+          "point": -0.03188481298026329,
+          "low": -0.0468124749107235,
+          "high": -0.018740004502193885
+        },
+        "chi": {
+          "point": -0.006746473673934675,
+          "low": -0.011258896463097797,
+          "high": -0.0027648841953462934
+        }
+      },
+      "stable": true,
+      "signs": [
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    "city_vs_persist": {
+      "adopted": true,
+      "word": "无法区分",
+      "bootstrap": {
+        "ny": {
+          "point": -4.679199289310267e-05,
+          "low": -0.0010221647909035337,
+          "high": 0.0007666379474778981
+        },
+        "chi": {
+          "point": -0.0009448563674332917,
+          "low": -0.0016430157007952348,
+          "high": -0.00016765841846604903
+        }
+      },
+      "stable": false,
+      "signs": [
+        -1.0,
+        -1.0,
+        1.0,
+        -1.0,
+        -1.0,
+        1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        1.0,
+        -1.0,
+        1.0
+      ]
+    },
+    "smaller_vs_persist": {
+      "adopted": true,
+      "word": "无法区分",
+      "bootstrap": {
+        "ny": {
+          "point": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "chi": {
+          "point": -0.0009448563674332917,
+          "low": -0.0016430157007952348,
+          "high": -0.00016765841846604903
+        }
+      },
+      "stable": false,
+      "signs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        1.0,
+        -1.0,
+        1.0
+      ]
+    }
+  }
+}
