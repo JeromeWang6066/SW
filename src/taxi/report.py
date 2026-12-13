@@ -80,7 +80,7 @@ def headline(results, lock):
         "# DC Taxi · 上车和下车的三天迁移实验", "",
         "源城列为迁移起点，目标均为 DC。源教师另表。每个通道独立训练，先在每个种子内等权平均两项 MAE、两项已开方的 RMSE，再统计五个种子的均值 ± 样本标准差。单位是每格每小时的次数。简单基线为确定值。", "",
         "主表按官方预处理对真值截尾。全年统计量包含未来分布信息。滚动校正用到了已发生的目标城观测，不能与静态迁移直接排名。旧上车测试段已经用于前期研究。", "",
-        "[实验协议](../../TAXI_DUAL_FLOW_PLAN.md) · [验证锁](validation.json) · [每次结果](runs.json) · [统计汇总](results.json) · [尺度核验](scale.md)", "",
+        "[实验协议](../../TAXI_DUAL_FLOW_PLAN.md) · [复现和论文参照](../../TAXI_DUAL_FLOW_RUNBOOK.md) · [验证锁](validation.json) · [每次结果](runs.json) · [统计汇总](results.json) · [尺度核验](scale.md)", "",
         "![全时段五次运行的上下车平均误差](comparison.png)", "",
         "## 全时段配对差", "",
         "候选减参照，负值表示误差降低。区间为 2000 次按天配对重抽的 95% 分位区间。五次方向按种子 42–46 排列，− 表示 MAE 下降。", "",
@@ -118,6 +118,18 @@ def scale_tables(results):
         for name, group in v["groups"].items():
             mean = "—" if group["mean"] is None else f"{group['mean']:.4f}"
             lines.append(f"|{k}|{name}|{group['n']}|{group['n']/v['n']:.2%}|{mean}|")
+    lines.extend(["", "## 原始真值比截尾真值多出的误差", "",
+                  "每列按通道计算两套标签下的平均误差之差，顺序为 ΔMAE / ΔRMSE。", "",
+                  "|路线|方法|上车|下车|两通道平均|", "|---|---|---:|---:|---:|"])
+    for item in results["summary"]:
+        table = item["scores"]
+        row = []
+        for channel in (*FLOWS, "avg"):
+            raw = table["raw_all"].get(channel)
+            clipped = table["all"].get(channel)
+            row.append(" / ".join(f"{x-y:+.4f}" for x, y in zip(raw["mean"], clipped["mean"]))
+                       if raw and clipped else "—")
+        lines.append(f"|{item['source'].upper()}|{label(item['method'])}|" + "|".join(row) + "|")
     for key, title in [("raw_all", "全时段未截尾真值"), ("high", "过门格"), ("low", "门下格"),
                        ("positive", "真实正值"), ("zero", "真实零值")]:
         lines.extend(["", "## " + title, "", "|路线|方法|上车 MAE|上车 RMSE|下车 MAE|下车 RMSE|平均 MAE|平均 RMSE|",

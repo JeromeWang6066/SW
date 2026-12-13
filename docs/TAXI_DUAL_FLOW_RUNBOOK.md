@@ -27,4 +27,29 @@ python -u scripts/35_taxi_dual_flow.py --stage report --lock <同一签名>
 
 可公开的结果写到 docs/profiles/taxi_dual_flow。pilot.json 和 validation.json 是验证阶段记录。runs.json 含每个模型、通道和种子的分组分数，源城教师在各自城市测试。确定性基线只算一次，seed 字段记为 0。P0 即 T2，避免重复计入。results.json 中数组的顺序为 MAE、RMSE，avg.values 按种子升序。缺失配对不补值。README.md、scale.md 和 comparison.png 从聚合记录生成。
 
-论文 Table 1 参考值见 [PAPER_COMPARISON.md](PAPER_COMPARISON.md) 第 2 节。论文数字与本项目新跑的结果分别保留，尤其是校正中的历史观测以及上车测试段此前的使用都需要披露。
+## 文献参照 · DC Taxi 三天
+
+下表抄录 [Jin 等，KDD 2022，Table 1](https://home.cse.ust.hk/~kaichen/papers/CrossTReS-kdd22.pdf) 的上下车平均误差，仅作数量级参照。旧版 [PAPER_COMPARISON.md](PAPER_COMPARISON.md) 中本项目的数值仅涵盖上车。第 35 号实验在 DC 上有相同的三天训练标签预算和两个预测通道，源城训练方式、模型及动态校正使用的历史观测仍有差异。
+
+|原文方法|源城|MAE|RMSE|
+|---|---|---:|---:|
+|ARIMA|—|1.81|5.20|
+|ST-Net|—|3.82|6.83|
+|Fine-Tuning|NY|1.723|4.675|
+|Fine-Tuning|CHI|1.700|4.566|
+|CrossTReS|NY|1.577|4.326|
+|CrossTReS|CHI|1.558|4.271|
+|CrossTReS-Mem|NY|1.542|4.211|
+|CrossTReS-Mem|CHI|1.518|4.241|
+
+## 查看训练进度
+
+从项目根目录在 PowerShell 执行以下命令。分母为 150。验证历史、逐点预测和测试缓存都不计入训练完成数。教师每轮有 5898 个训练窗口，DC 模型每轮只有 72 个，所以两类任务的耗时差别很大。
+
+```powershell
+Get-ChildItem logs/taxi_dual_flow/*/seed*/*.json -File |
+    Where-Object { $_.Name -notmatch '\.(history|test)\.json$' } |
+    ForEach-Object { Get-Content -LiteralPath $_.FullName -Raw | ConvertFrom-Json } |
+    Where-Object { $_.status -eq 'trained' } |
+    Group-Object { $_.identity.job.seed } | Select-Object Name, Count
+```
