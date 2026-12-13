@@ -1,0 +1,30 @@
+# 实验 35 · 复现与核对
+
+[固定协议](TAXI_DUAL_FLOW_PLAN.md)规定训练矩阵、时间预算、评价分母和判定规则。下面的命令在项目根目录和已激活的 Python 环境执行。数据沿用 [DATA.md](DATA.md)，每座城市需同时提供命名明确的 Taxi 上车和下车数组。真实运行使用单卡 CUDA。安装 requirements.txt 及 pytest 后可在 CPU 上运行合成测试。
+
+## 执行顺序
+
+```sh
+python -m pytest -q tests
+python -u scripts/35_taxi_dual_flow.py --stage preflight
+python -u scripts/35_taxi_dual_flow.py --stage prepare --seed 42
+python -u scripts/35_taxi_dual_flow.py --stage prepare
+```
+
+- 预检核对 6 个数组、任务唯一性和两份历史上车微调的验证误差。历史回归使用本机原有的 finetune_ny2dc.pt、finetune_chi2dc.pt 和 logs 中对应的 G1C 日志，来源必须可信。旧模型不参与新训练。
+- prepare 依次执行 train、export-val、calibrate，也可逐阶段运行。首次只执行 42，共 30 项训练。先核对 pilot.json，再启动全量。完整矩阵共 150 项。已完成任务会核验参数、数据和权重哈希后跳过。若进程中断，重新执行同一条命令，未完成的单项从原种子重启。同一输出目录禁止并行启动多个写入进程。
+- 独立教师按流量、种子、源城匹配。迁移指定 DC 的掩码。优化器只更新学生，KD 教师保持 eval。训练批量为 8，验证和测试推理批量为 64。各任务用对应种子的独立 PyTorch 生成器打乱训练窗。GPU 算法可能存在微小运行差异。
+- 验证只缓存逐日校正需要的微调历史，时间范围 [5592,7344)。锁包含模型、历史和代码指纹，以及每一组触发数、斜率分子、分母和是否采用。检查完整 validation.json 后保存其版本，再用控制台输出的完整 validation lock 签名评分。
+
+```sh
+python -u scripts/35_taxi_dual_flow.py --stage score-test --lock <完整签名>
+python -u scripts/35_taxi_dual_flow.py --stage report --lock <同一签名>
+```
+
+## 文件约定
+
+本地输出在 checkpoints/taxi_dual_flow 和 logs/taxi_dual_flow 下。任务路径含通道、种子、城市、方法及蒸馏权重。训练日志记录验证曲线、耗时、掩码和教师指纹，历史和测试缓存分开。只在核验锁后做正式测试推理。报告命令还会生成本地 summary.csv。
+
+可公开的结果写到 docs/profiles/taxi_dual_flow。pilot.json 和 validation.json 是验证阶段记录。runs.json 含每个模型、通道和种子的分组分数，源城教师在各自城市测试。确定性基线只算一次，seed 字段记为 0。P0 即 T2，避免重复计入。results.json 中数组的顺序为 MAE、RMSE，avg.values 按种子升序。缺失配对不补值。README.md、scale.md 和 comparison.png 从聚合记录生成。
+
+论文 Table 1 参考值见 [PAPER_COMPARISON.md](PAPER_COMPARISON.md) 第 2 节。论文数字与本项目新跑的结果分别保留，尤其是校正中的历史观测以及上车测试段此前的使用都需要披露。
